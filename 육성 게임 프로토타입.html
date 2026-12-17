@@ -91,30 +91,30 @@ const SCRIPT = {
   food: {
     prompt: "무엇을 줄까?",
     choices: [
-      { label: "따뜻한 수프", say: "후루룩… 따뜻해서 좋아!", fx: { full: +2 } },
-      { label: "달콤한 케이크", say: "와, 케이크다! 너무 맛있어!", fx: { full: +1, happy: +1 } },
-      { label: "간단한 빵", say: "냠냠. 이 정도면 괜찮아.", fx: { full: +1 } }
+      { label: "물", say: "시원해요. 갈증이 해소되는 것 같네요.", fx: { full: +1 } },
+      { label: "올리브", say: "감사합니다. 집에서 만들어오신 건가요?", fx: { full: +1, happy: +1 } },
+      { label: "간단한 빵", say: "항상 챙겨주셔서 고맙습니다.", fx: { full: +2 } }
     ],
-    full: "배가 불러서 더는 못 먹겠어…"   // 포만도가 5일 때 표시
+    full: "아, 지금은 괜찮습니다…"   // 포만도가 5일 때 표시
   },
 
   talk: {
     prompt: "무슨 이야기를 할까?",
     choices: [
-      { label: "오늘 있었던 일 묻기", say: "음, 오늘은 말이야…", fx: { happy: +1 } },
-      { label: "칭찬해 주기", say: "에헤헤, 쑥스럽네!", fx: { happy: +2 } },
-      { label: "따끔하게 충고하기", say: "…알겠어. 조심할게.", fx: { happy: -1 } }
+      { label: "오늘 있었던 일 묻기", say: "음, 오늘은 말이죠…", fx: { happy: +1 } },
+      { label: "칭찬해 주기", say: "고마워요. 더 노력하겠습니다.", fx: { happy: +2 } },
+      { label: "농담 던지기", say: "...독특한 이야기네요.", fx: { happy: -1 } }
     ]
   },
 
   activity: {
     prompt: "무엇을 할까?",
     choices: [
-      { label: "산책하기", say: "바람이 시원해서 기분 좋다!", fx: { happy: +1, tired: +1, full: -1 } },
-      { label: "공부하기", say: "으… 머리가 지끈거려.", fx: { tired: +2, full: -1 } },
-      { label: "푹 쉬기", say: "휴, 좀 살 것 같아.", fx: { tired: -2 } }
+      { label: "산책하기", say: "가끔은 바람을 쐬는 것도 나쁘지 않네요.", fx: { happy: +1, tired: +1, full: -1 } },
+      { label: "연극 준비하기", say: "오늘은 이 대목을 연습하면 되나요?", fx: { happy: +1, tired: +2, full: -1 } },
+      { label: "푹 쉬기", say: "이제 내일을 준비해야죠.", fx: { tired: -2 } }
     ],
-    exhausted: "너무 피곤해서 아무것도 못 하겠어… 쉬게 해 줘."  // 피로도가 5일 때 (휴식 외)
+    exhausted: "지금은 너무 피곤하네요... 조금만 쉬겠습니다."  // 피로도가 5일 때 (휴식 외)
   }
 };
 
